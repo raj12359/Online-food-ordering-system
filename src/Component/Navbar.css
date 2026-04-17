@@ -1,0 +1,77 @@
+.navbar{
+    height:80px;
+    width:100%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border:1px solid red; */
+}
+
+.navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49557e;
+}
+
+#mylogo{
+    width:120px;
+    cursor:pointer;
+}
+
+.navbar-menu{
+    list-style-type: none;
+    display:flex;
+    gap:25px;
+    cursor:pointer;
+}
+
+.navbar-icon{
+    display:flex;
+    gap:25px;
+    cursor:pointer;
+    align-items: center;
+}
+
+.rightimg{
+    height:25px;
+}
+
+.navbar-basket{
+    position:relative;
+}
+.navbar-basket .dot{
+    position: absolute;
+    min-width: 10px;
+    min-height: 10px;
+    background-color: tomato;
+    border-radius: 5px;
+    top:-8px;
+    right:-8px;
+}
+
+.signin-btn{
+    border:1px solid black;
+    padding:7px 15px;
+    border-radius:20px;
+    transition: 0.3s;
+}
+
+.signin-btn:hover{
+   border:1px solid rgb(22, 247, 1);
+   background: #fff4f2;
+}
+
+
+@media (max-width:800px) {
+    .navbar-menu{
+        display:none;
+    }
+    .navbar-icon{
+        gap:15px;
+    }
+    .rightimg{
+        height:20px;
+    }
+}
+
+
+
